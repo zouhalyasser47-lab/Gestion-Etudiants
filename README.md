@@ -13,3 +13,4 @@ Connexion : admin@isfo.ma / admin123
 
 ## Déploiement (Netlify)
 Build command : npm run build | Publish directory : dist
+ 
